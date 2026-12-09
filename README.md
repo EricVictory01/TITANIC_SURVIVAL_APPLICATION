@@ -41,16 +41,16 @@ git push -u origin main
 4. **Start Command:** `uvicorn main:app --host 0.0.0.0 --port $PORT`
 5. **Instance type:** Free
 6. **Environment → Add variable:** `PYTHON_VERSION` = `3.12.3`
-7. **Create Web Service.** When it says *Live*, copy the URL (e.g. `https://titanic-api-xxxx.onrender.com`).
-8. Open `<your-url>/docs` and test `POST /predict` (Try it out → Execute).
+7. **Create Web Service.
+8. Open (https://titanic-survival-application.onrender.com)
 
 ## 4. Publish the frontend on Streamlit Community Cloud
 1. share.streamlit.io → sign in with GitHub → **Create app**.
 2. Repository `EricVictory01/titanic`, branch `main`, **Main file path:** `frontend/app.py`
 3. **Advanced settings → Python version:** 3.12 · **Secrets:**
+4. https://titanicsurvivalapplication-64fh6nwjpadtp8aivh4mda.streamlit.app/
    ```
-   API_URL = "https://your-render-url.onrender.com"
+   API_URL = "https://titanic-survival-application.onrender.com"
    ```
-4. **Deploy.** You get a public link to share.
+5. **Deploy.**
 
-Note: Render's free tier sleeps after ~15 min idle, so the first prediction can take about a minute.
