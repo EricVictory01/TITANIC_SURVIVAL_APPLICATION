@@ -1,2 +1,10 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic==2.14.4
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy
+scipy
+joblib==1.6.0
 streamlit
 requests
